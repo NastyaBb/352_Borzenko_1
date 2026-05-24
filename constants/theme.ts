@@ -1,0 +1,90 @@
+export const theme = {
+  primary: '#6C5CE7',
+  primaryLight: '#A29BFE',
+  primaryDark: '#5A4BD1',
+  secondary: '#00B894',
+  secondaryLight: '#55EFC4',
+  secondaryDark: '#00A381',
+  accent: '#FDCB6E',
+  accentDark: '#F0B132',
+
+  background: '#F8F9FA',
+  backgroundSecondary: '#FFFFFF',
+  surface: '#FFFFFF',
+  surfaceElevated: '#FFFFFF',
+
+  textPrimary: '#1A1A2E',
+  textSecondary: '#6B7280',
+  textTertiary: '#9CA3AF',
+  textInverse: '#FFFFFF',
+
+  success: '#00B894',
+  error: '#E17055',
+  warning: '#FDCB6E',
+  info: '#74B9FF',
+
+  border: '#E5E7EB',
+  borderLight: '#F3F4F6',
+  divider: '#F0F0F0',
+
+  cardShadow: {
+    shadowColor: '#6C5CE7',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.08,
+    shadowRadius: 12,
+    elevation: 4,
+  },
+  cardShadowLight: {
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.06,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 20,
+    xxl: 24,
+    xxxl: 32,
+  },
+
+  borderRadius: {
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 20,
+    xxl: 24,
+    full: 9999,
+  },
+
+  typography: {
+    heroValue: { fontSize: 48, fontWeight: '700' as const },
+    title: { fontSize: 28, fontWeight: '700' as const },
+    subtitle: { fontSize: 20, fontWeight: '600' as const },
+    cardTitle: { fontSize: 16, fontWeight: '600' as const },
+    body: { fontSize: 15, fontWeight: '400' as const },
+    bodyBold: { fontSize: 15, fontWeight: '600' as const },
+    caption: { fontSize: 13, fontWeight: '400' as const },
+    label: { fontSize: 11, fontWeight: '600' as const, textTransform: 'uppercase' as const, letterSpacing: 1 },
+    flashcardFront: { fontSize: 36, fontWeight: '700' as const },
+    flashcardBack: { fontSize: 28, fontWeight: '600' as const },
+    buttonText: { fontSize: 16, fontWeight: '600' as const },
+  },
+
+  topicColors: [
+    '#6C5CE7',
+    '#E17055',
+    '#00B894',
+    '#0984E3',
+    '#FDCB6E',
+    '#E84393',
+    '#00CEC9',
+    '#F39C12',
+    '#6C5CE7',
+    '#2ECC71',
+  ],
+};
